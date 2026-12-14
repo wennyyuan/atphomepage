@@ -759,6 +759,16 @@ module.exports = {
                     cn: 'Envora 正在构建机器人基础模型（robot foundation model），使机器人能够推理、实验并通过物理交互进行学习，其核心由自研的物理仿真引擎驱动。',
                     en: 'Envora is building a robot foundation model that enables robots to reason, experiment, and learn through physical interaction. The model is powered by an in-house physics simulation engine.'
                 }
+            },
+            {
+                name: {
+                    cn: 'HopeAI',
+                    en: 'HopeAI'
+                },
+                desc: {
+                    cn: '面向药物临床开发的 AI 原生工作台。HopeAI 将专业 AI 智能体、循证数据与经验证的统计方法整合为一体化平台，帮助临床开发团队做出更快、更有据的决策，设计更精简、更高成功率的临床试验。',
+                    en: 'HopeAI is an AI-native workspace for clinical drug development. It brings specialized AI agents, evidence-based data, and validated statistical methods into a single platform, helping clinical development teams make faster, better-informed decisions and design leaner trials with a higher probability of success.'
+                }
             }
         ]
     },
