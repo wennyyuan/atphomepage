@@ -769,6 +769,16 @@ module.exports = {
                     cn: '面向药物临床开发的 AI 原生工作台。HopeAI 将专业 AI 智能体、循证数据与经验证的统计方法整合为一体化平台，帮助临床开发团队做出更快、更有据的决策，设计更精简、更高成功率的临床试验。',
                     en: 'HopeAI is an AI-native workspace for clinical drug development. It brings specialized AI agents, evidence-based data, and validated statistical methods into a single platform, helping clinical development teams make faster, better-informed decisions and design leaner trials with a higher probability of success.'
                 }
+            },
+            {
+                name: {
+                    cn: 'GoVeda',
+                    en: 'GoVeda'
+                },
+                desc: {
+                    cn: '总部位于新加坡的 AI 知识产权平台。GoVeda 将自研 IP 模型与前沿 AI 模型相结合，让企业和创新者用自然语言即可检索全球专利、论文与市场信息，覆盖从技术机会识别、障碍专利分析到组合管理的完整 IP 工作流，帮助企业把知识产权变成增长引擎。',
+                    en: 'GoVeda is a Singapore-based AI platform for intellectual property. It combines proprietary IP models with advanced AI models so businesses and innovators can search global patents, research papers, and market information in natural language. It supports the full IP workflow, from identifying technology opportunities and analyzing potentially blocking patents to managing IP portfolios, helping businesses turn intellectual property into a driver of growth.'
+                }
             }
         ]
     },
