@@ -330,7 +330,9 @@
       'CubyFun': { logo: 'cubyfun.webp', link: 'https://www.cubyfun.com/' },
       'Pyromind Dynamics': { logo: 'pyromind.jpeg', link: 'https://pyromind.ai/' },
       'Dzine': { logo: 'dzine.jpeg', link: 'https://www.dzine.ai/' },
-      'Thunderbit': { logo: 'thunderbit.png', link: 'https://thunderbit.com/' }
+      'Thunderbit': { logo: 'thunderbit.png', link: 'https://thunderbit.com/' },
+      [lang === 'cn' ? '可灵 AI' : 'Kling AI']: { logo: 'kling-ai.png', link: 'https://kling.ai/' },
+      'Envora': { logo: 'envora.png', link: 'https://envora.world/', preserveColors: true }
     };
     %>
     <!-- portfolios模块 -->
@@ -354,7 +356,7 @@
             const config = projectConfig[projectName] || {};
             const hasLogo = config.logo || false;
             const hasLink = config.link || false;
-            const noFilter = ['票圈视频', 'Nextie 明日新程', 'Pyromind Dynamics', 'Dzine'].includes(projectName);
+            const noFilter = config.preserveColors || ['票圈视频', 'Nextie 明日新程', 'Pyromind Dynamics', 'Dzine'].includes(projectName);
           %>
           <div class="avatar portfolio-avatar<%= noFilter ? ' img-no-filter' : '' %>">
           <% if (hasLogo) { %>

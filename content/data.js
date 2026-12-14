@@ -739,6 +739,26 @@ module.exports = {
                     cn: '运营中',
                     en: 'Operating'
                 }
+            },
+            {
+                name: {
+                    cn: '可灵 AI',
+                    en: 'Kling AI'
+                },
+                desc: {
+                    cn: '可灵 AI 是快手旗下的 AI 视频生成平台，也是全球领先的视频生成模型之一。可灵致力于将前沿的视频生成能力带给全球创作者与开发者，广泛应用于广告营销、影视创作、电商展示等多元场景，推动 AI 视频生成从“能否生成”迈向专业级内容生产。',
+                    en: 'Kling AI, developed by Kuaishou, is an AI video generation platform and one of the world’s leading video generation models. It brings advanced video generation capabilities to creators and developers worldwide, with applications in advertising, film and television, and e-commerce. Its goal is to move AI video beyond proof of concept and into professional content production.'
+                }
+            },
+            {
+                name: {
+                    cn: 'Envora',
+                    en: 'Envora'
+                },
+                desc: {
+                    cn: 'Envora 正在构建机器人基础模型（robot foundation model），使机器人能够推理、实验并通过物理交互进行学习，其核心由自研的物理仿真引擎驱动。',
+                    en: 'Envora is building a robot foundation model that enables robots to reason, experiment, and learn through physical interaction. The model is powered by an in-house physics simulation engine.'
+                }
             }
         ]
     },
