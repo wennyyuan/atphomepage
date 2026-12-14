@@ -1107,6 +1107,41 @@ a.close {
 	filter: none;
 }
 
+.portfolio-logo-crop {
+	position: relative;
+	width: 100%;
+	overflow: hidden;
+}
+
+.portfolio-avatar .portfolio-logo-crop img {
+	position: absolute;
+	max-width: none;
+	max-height: none;
+	height: auto;
+	filter: url(#portfolio-logo-white);
+}
+
+.portfolio-logo-nextie {
+	width: 75%;
+	aspect-ratio: 211 / 132;
+}
+
+.portfolio-logo-nextie img {
+	width: calc(100% * 225 / 211);
+	left: calc(-100% * 6 / 211);
+	top: calc(-100% * 43 / 132);
+}
+
+.portfolio-logo-pyromind {
+	aspect-ratio: 960 / 130;
+}
+
+.portfolio-logo-pyromind img {
+	width: calc(100% * 1080 / 960);
+	left: calc(-100% * 75 / 960);
+	top: calc(-100% * 136 / 130);
+}
+
 .portfolio-name-placeholder {
 	width: 100%;
 	height: 100%;

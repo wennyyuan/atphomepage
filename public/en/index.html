@@ -369,6 +369,13 @@
     </div>
     
     
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <filter id="portfolio-logo-white" color-interpolation-filters="sRGB">
+        <!-- Convert dark marks to white with opacity, preserving the original alpha. -->
+        <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -.472 -1.588 -.160 0 2.08" />
+        <feComposite in2="SourceAlpha" operator="in" />
+      </filter>
+    </svg>
     <!-- portfolios模块 -->
     <div class="box">
       <div class="title animate-scroll" id="portfolios">
@@ -388,7 +395,9 @@
           
           <div class="avatar portfolio-avatar">
           
+            
             <img data-src="/statics/logos/truesight.png" alt="Truesight" />
+            
           
           </div>
           <div class="name">
@@ -428,7 +437,9 @@
           
           <div class="avatar portfolio-avatar">
           
-            <div class="portfolio-name-placeholder">Nextie</div>
+            <div class="portfolio-logo-crop portfolio-logo-nextie">
+            <img data-src="/statics/logos/nextie.png" alt="Nextie" />
+            </div>
           
           </div>
           <div class="name">
@@ -438,6 +449,8 @@
         <div class="intro">
           <h3>Nextie</h3>
           <p>由「微软小冰之父」李笛创立，专注研发「群体智能认知模型」，推出多智能体平台「团子」。</p>
+          
+          <p><a href="https://mytuanzi.com/" target="_blank" class="portfolio-link">https://mytuanzi.com/</a></p>
           
         </div>
         </li>
@@ -466,7 +479,9 @@
           
           <div class="avatar portfolio-avatar">
           
+            
             <img data-src="/statics/logos/cubyfun.webp" alt="CubyFun" />
+            
           
           </div>
           <div class="name">
@@ -485,9 +500,11 @@
         <li>
         <div class="user-info-box">
           
-          <div class="avatar portfolio-avatar img-no-filter">
+          <div class="avatar portfolio-avatar">
           
+            <div class="portfolio-logo-crop portfolio-logo-pyromind">
             <img data-src="/statics/logos/pyromind.jpeg" alt="Pyromind Dynamics" />
+            </div>
           
           </div>
           <div class="name">
@@ -508,7 +525,9 @@
           
           <div class="avatar portfolio-avatar img-no-filter">
           
+            
             <img data-src="/statics/logos/dzine.jpeg" alt="Dzine" />
+            
           
           </div>
           <div class="name">
@@ -529,7 +548,9 @@
           
           <div class="avatar portfolio-avatar">
           
+            
             <img data-src="/statics/logos/thunderbit.png" alt="Thunderbit" />
+            
           
           </div>
           <div class="name">
@@ -550,7 +571,9 @@
           
           <div class="avatar portfolio-avatar">
           
+            
             <img data-src="/statics/logos/kling-ai.png" alt="Kling AI" />
+            
           
           </div>
           <div class="name">
@@ -571,7 +594,9 @@
           
           <div class="avatar portfolio-avatar img-no-filter">
           
+            
             <img data-src="/statics/logos/envora.png" alt="Envora" />
+            
           
           </div>
           <div class="name">
@@ -592,7 +617,9 @@
           
           <div class="avatar portfolio-avatar">
           
+            
             <img data-src="/statics/logos/hopeai.png" alt="HopeAI" />
+            
           
           </div>
           <div class="name">
