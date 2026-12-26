@@ -779,6 +779,16 @@ module.exports = {
                     cn: '总部位于新加坡的 AI 知识产权平台。GoVeda 将自研 IP 模型与前沿 AI 模型相结合，让企业和创新者用自然语言即可检索全球专利、论文与市场信息，覆盖从技术机会识别、障碍专利分析到组合管理的完整 IP 工作流，帮助企业把知识产权变成增长引擎。',
                     en: 'GoVeda is a Singapore-based AI platform for intellectual property. It combines proprietary IP models with advanced AI models so businesses and innovators can search global patents, research papers, and market information in natural language. It supports the full IP workflow, from identifying technology opportunities and analyzing potentially blocking patents to managing IP portfolios, helping businesses turn intellectual property into a driver of growth.'
                 }
+            },
+            {
+                name: {
+                    cn: 'openTag',
+                    en: 'openTag'
+                },
+                desc: {
+                    cn: 'openTag 是 Slack 和飞书里的 AI 同事。在聊天里 @ 它，就能把工作交给 Claude Code、Codex 等 AI agent 完成。agent 运行在用户自己的电脑上，使用已有的订阅或 API key，不锁定任何模型供应商。',
+                    en: 'openTag is an AI coworker for Slack and Lark. Mention it in a chat to hand work to AI agents such as Claude Code and Codex. Agents run on your own machine with your existing subscription or API key, so you are never locked in to one model provider.'
+                }
             }
         ]
     },
